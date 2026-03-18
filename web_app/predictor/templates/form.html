@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Churn Prediction</title>
+</head>
+<body>
+
+    <h2>Customer Churn Prediction</h2>
+
+    <form action="/predict/" method="post">
+        {% csrf_token %}
+
+        <label>Age:</label><br>
+        <input type="number" name="age" required><br><br>
+
+        <label>Monthly Charges:</label><br>
+        <input type="number" name="charges" required><br><br>
+
+        <label>Contract Type:</label><br>
+        <select name="contract">
+            <option value="0">Monthly</option>
+            <option value="1">Yearly</option>
+        </select><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+</body>
+</html>
